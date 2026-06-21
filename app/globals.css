@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 215 28% 8%;
+    --foreground: 200 20% 94%;
+
+    --card: 215 25% 11%;
+    --card-foreground: 200 20% 94%;
+
+    --popover: 215 25% 11%;
+    --popover-foreground: 200 20% 94%;
+
+    --primary: 173 52% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 20% 17%;
+    --secondary-foreground: 200 15% 90%;
+
+    --muted: 215 18% 15%;
+    --muted-foreground: 212 12% 62%;
+
+    --accent: 18 65% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 152 45% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 36 75% 52%;
+    --warning-foreground: 215 30% 12%;
+
+    --border: 215 18% 21%;
+    --input: 215 18% 23%;
+    --ring: 173 52% 42%;
+
+    --chart-1: 173 52% 42%;
+    --chart-2: 18 65% 56%;
+    --chart-3: 152 45% 42%;
+    --chart-4: 210 60% 58%;
+    --chart-5: 36 75% 52%;
+
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .glass {
+    background: hsl(215 25% 18% / 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .glass-dark {
+    background: hsl(215 30% 6% / 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .animate-shimmer {
+    animation: shimmer 1.5s infinite;
+  }
+}
